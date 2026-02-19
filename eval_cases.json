@@ -1,0 +1,29 @@
+[
+  {
+    "company_name": "LowCo",
+    "reporting_year": 2023,
+    "scope1_value": 1000,
+    "scope1_unit": "kg_co2e",
+    "scope2_value": 5,
+    "scope2_unit": "t_co2e",
+    "energy_consumption_kwh": 10000
+  },
+  {
+    "company_name": "MidCo",
+    "reporting_year": 2023,
+    "scope1_value": 200000,
+    "scope1_unit": "kg_co2e",
+    "scope2_value": 120,
+    "scope2_unit": "t_co2e",
+    "energy_consumption_kwh": 250000
+  },
+  {
+    "company_name": "HighCo",
+    "reporting_year": 2022,
+    "scope1_value": 1500000,
+    "scope1_unit": "kg_co2e",
+    "scope2_value": 900,
+    "scope2_unit": "t_co2e"
+  }
+]
+
